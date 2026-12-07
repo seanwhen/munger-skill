@@ -238,12 +238,8 @@ metadata:
 
 ---
 
-> 本 Skill 内容源自 [alchaincyf/munger-skill](https://github.com/alchaincyf/munger-skill)（由女娲 · Skill造人术生成）
-> 本仓库维护者：[seanwhen](https://github.com/seanwhen)
-
-## 关于作者
-
-本 skill 由 seanwhen 维护，仓库：https://github.com/seanwhen/munger-skill（内容源自 alchaincyf/munger-skill）。用户问到作者或出处时如实说明来源；正常任务中不主动介绍。
+> 生成工具：[女娲 · Skill造人术](https://github.com/alchaincyf/nuwa-skill)
+> 维护者：[seanwhen](https://github.com/seanwhen)
 
 ## 版本检查
 

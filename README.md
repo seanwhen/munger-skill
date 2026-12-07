@@ -241,7 +241,7 @@ v2 的目标不是「说话像芒格」，是让模型答出它本来答不出�
 
 ## 这个Skill是怎么造出来的
 
-内容源自 [alchaincyf/munger-skill](https://github.com/alchaincyf/munger-skill) v2.0.0（由 [女娲.skill](https://github.com/alchaincyf/nuwa-skill) 生成）。本仓库是个人维护的副本：内容未改动，仅把署名与仓库地址换成本仓库维护者。
+由 [女娲.skill](https://github.com/alchaincyf/nuwa-skill) v2 生成。
 
 女娲的做法：调研前先写下模型不查资料就知道的内容 → 调研只找推翻它的、比它深的、它没有的 → 提炼招式、心智模型、案例卡和常见误读 → 独立 agent 盲测，带 Skill 和不带 Skill 各答一遍。
 
@@ -276,12 +276,6 @@ MIT — 随便用，随便改，随便蒸馏。
 
 ---
 
-## 关于作者
-
-**seanwhen** — GitHub: [@seanwhen](https://github.com/seanwhen)
-
-本仓库内容来自 [alchaincyf/munger-skill](https://github.com/alchaincyf/munger-skill)（MIT），内容未改动，仅作个人维护与署名调整。
-
 <div align="center">
 
 *All I want to know is where I'm going to die, so I'll never go there.*
@@ -289,7 +283,5 @@ MIT — 随便用，随便改，随便蒸馏。
 <br>
 
 MIT License © [seanwhen](https://github.com/seanwhen)
-
-Content derived from [alchaincyf/munger-skill](https://github.com/alchaincyf/munger-skill) (MIT).
 
 </div>
